@@ -7,8 +7,7 @@ const Server = express();
 
 Server.use(
   cors({
-    origin: process.env.CORSO,
-    origin: "http://localhost:5173",
+    origin: process.env.CORSO || "http://localhost:5173",
     credentials: true,
   }),
 );
