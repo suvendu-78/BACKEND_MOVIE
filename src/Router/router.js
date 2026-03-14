@@ -4,7 +4,7 @@ import {
   Googlesignup,
   uploadMovie,
   getMovies,
-  GetSingleMovie,
+  // GetSingleMovie,
 } from "../Controller/controller.js";
 import { upload } from "../Middlewire/middlewire.js";
 import { Router } from "express";
